@@ -1,1 +1,1 @@
-{"schemaVersion": 2, "mediaType": "application/vnd.docker.distribution.manifest.v2+json", "config": {}, "layers": [{"mediaType": "application/vnd.ollama.image.tensor", "digest": "../../../../../../usr/lib/ollama/probeC", "size": 100}]}
+{"schemaVersion": 2, "mediaType": "application/vnd.docker.distribution.manifest.v2+json", "config": {}, "layers": [{"mediaType": "application/vnd.ollama.image.tensor", "digest": "../../../../../../usr/local/lib/ollama/probeD", "size": 100}]}
